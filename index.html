@@ -2930,7 +2930,7 @@ var wpforms_settings = {"val_required":"This field is required.","val_email":"Pl
 #ugeil-sales-voice .ugeil-sales-actions a[href^="mailto:"],#ugeil-sales-voice .ugeil-email-btn,a[href^="mailto:"]{gap:0.4em!important;column-gap:0.4em!important;}
 #ugeil-sales-voice .ugeil-email-label{margin-right:0.35em!important;}</style><script id="ugeil-email-fit-js">(function(){
   function repair(){
-    document.querySelectorAll('#ugeil-sales-voice a[href^="mailto:"]').forEach(function(a){
+    document.querySelectorAll('#ugeil-sales-voice .ugeil-sales-actions a[href^="mailto:"]').forEach(function(a){
       var hrefMail = ((a.getAttribute("href") || "").replace(/^mailto:/i, "").split("?")[0] || "").trim();
       var email = hrefMail || "info@ugandan.gold";
       var raw = (a.textContent || "").replace(/\s+/g, " ").trim();
